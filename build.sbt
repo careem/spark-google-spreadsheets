@@ -58,14 +58,14 @@ pomIncludeRepository := { _ => false }
 
 credentials += Credentials(
   realm = "Artifactory Realm",
-  host = "artifactory-pro.careem-internal.com",
+  host = "artifact.careem-engineering.com",
   userName = Properties.envOrElse("ARTIFACT_USER", ""),
   passwd = Properties.envOrElse("ARTIFACT_PASS", "")
 )
 
 publishMavenStyle := true
 
-publishTo := Some("Artifactory Realm" at "https://artifactory-pro.careem-internal.com/artifactory/sbt-local")
+publishTo := Some("Artifactory Realm" at "https://artifact.careem-engineering.com/artifactory/sbt-local")
 
 
 pomExtra := (
